@@ -13,4 +13,4 @@ jobs:
       checks: write
       pull-requests: write
       statuses: write
-    uses: sous-chefs/.github/.github/workflows/lint-unit.yml@v9.0.3
+    uses: sous-chefs/.github/.github/workflows/lint-unit.yml@v9.0.4
